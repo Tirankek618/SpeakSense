@@ -1,0 +1,11 @@
+.env
+.env.*
+*.token
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/
+*.mp3
+*.wav
+*.zip
+.DS_Store
