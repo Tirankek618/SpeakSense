@@ -4,7 +4,7 @@ Embedded speech classification using a quantized convolutional neural network (C
 
 **Author:** Tiranke Kaba  
 **Institution:** New York Institute of Technology (NYIT)  
-**Course:** EENG 780: Efficient AI \& ML
+**Course:** EENG 860: Efficient AI \& ML
 
 ## Overview
 
@@ -30,11 +30,11 @@ The system detects the presence of selected target words, not individual word co
 
 ```mermaid
 flowchart LR
- A\[Digital microphone] --> B\[8-second audio clip]
- B --> C\[Log-Mel features]
- C --> D\[INT8 CNN on ESP32-S3]
- D --> E\[USB serial]
- E --> F\[PowerShell dashboard]
+ A\\\\\\\[Digital microphone] --> B\\\\\\\[8-second audio clip]
+ B --> C\\\\\\\[Log-Mel features]
+ C --> D\\\\\\\[INT8 CNN on ESP32-S3]
+ D --> E\\\\\\\[USB serial]
+ E --> F\\\\\\\[PowerShell dashboard]
 ```
 
 ## Hardware and development environment
@@ -114,7 +114,7 @@ Note: Historical metrics may differ on reruns. The final submission notebook has
 1. Open `firmware/SpeakSense/SpeakSense.ino` in Arduino IDE. Install the Espressif ESP32 board package and Chirale\_TensorFlowLite library. Select XIAO\_ESP32S3 and enable PSRAM.
 2. Connect the board by USB, select its serial port and upload the sketch.
 3. Close Arduino Serial Monitor. Edit the dashboard script port name if your board is not on COM3.
-4. In Windows PowerShell, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\dashboard\\SpeakSense\_Dashboard.ps1` from the repository root. Click Start Recording. The displayed threshold updates when the board reports it.
+4. In Windows PowerShell, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\\\\\\\dashboard\\\\\\\\SpeakSense\\\\\\\_Dashboard.ps1` from the repository root. Click Start Recording. The displayed threshold updates when the board reports it.
 
 ## Limitations and future work
 
